@@ -29,6 +29,10 @@ Overall accuracy on unseen subjects: 72.3%
 
 Accuracy per held-out subject ranged from 41.5% to 84%.
 
+ROC curves per sleep stage (AUC: N3 0.98, Wake 0.95, REM 0.91, N2 0.89, N1 0.82):
+<img width="459" height="411" alt="Screenshot 2026-12-02 142418" src="https://github.com/user-attachments/assets/2151d26a-03a7-46c3-ae56-e4eb44d2d2dc" />
+
+
 ## Limitations
 - Only 6 subjects and one dataset; results may not carry over to other recordings or devices.
 - N1 is the hardest stage (few examples, looks like Wake and N2).
